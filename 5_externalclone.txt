@@ -1,4 +1,4 @@
-in order to access the repo from others : image like we are set into a team work :
+in order to access the repo from others : imagine like we are set into a team work :
 
 then we will have access to the work to make changes or do individual work:
 
@@ -10,7 +10,7 @@ first go the repo that is avalible or given
 >> it will downloaded and open with your ide / code editor .
 
 
-now you have the access to the repo now you can edit or make any chaanges or include new features and similarly from working ddirectory to staging and to commmiting and finally to repo.
+now you have the access to the repo now you can edit or make any changes or include new features and similarly from working directory to staging and to commmiting and finally to remote repo.
 
 
 some simple commands :

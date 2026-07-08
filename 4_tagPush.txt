@@ -1,6 +1,6 @@
 actually we have another here to cover that is : 
 
-when a developer is creating some software definitely there will be some versioin changes in the software regulary .
+when a developer is creating some software definitely there will be some version changes in the software regulary .
 
 fo that to create such version updates , in gereal it is tags : 
     so lets create v1.0 and push this the git hub repository
@@ -13,7 +13,7 @@ fo that to create such version updates , in gereal it is tags :
         git push origin main
         git push origin (version name given)
 
-        with thid its like given a type of 1st version .
+        with this its like given a type of 1st version .
 
 now add another version this with adding a an add tag command --->
     sorry i forgot to mention in v1.0 before adding we need to add --> git tag -a (version name) -m "(valid message)"   ----> so developers also will update things aaccording to versioins.

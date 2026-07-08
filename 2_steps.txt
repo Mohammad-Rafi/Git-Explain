@@ -5,7 +5,7 @@ if you have already created folder then dont do this or you the properfile type 
 
 >>>
 
-cd file_name     --> git git-explain (name same as in github)
+cd file_name     --> git [git-explain] (name same as in github)
 
 --check : ls -a  or ls ----
 
@@ -53,7 +53,7 @@ ssh-keygen -o   --->  if already found before not required to do agian this step
     cd folder_name   --> we agian enter into the git hub local repo
 
     ls -a (to check the inside main content to ensue just incase)  
-
+    
     git remote add origin (copy ssh link from code site of the named repo)
 
     git push -u origin main
